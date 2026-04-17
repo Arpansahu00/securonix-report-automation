@@ -1,0 +1,12 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated Reports
+*.xlsx
+
+# Environment & IDE
+venv/
+.vscode/
+.idea/
